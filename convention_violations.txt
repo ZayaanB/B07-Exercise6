@@ -1,0 +1,11 @@
+Coding Convention Violations in Exercise 5 - Zayaan Bhanwadia
+
+1. In Square.java, on line 14, the line is over the character limit which is 80 (Section 4.1)
+
+2. In Square.java, on lines 4-7, Triangle.java, on lines 4-6: variable names A, B, C, D start with an uppercase letter (Section 9)
+
+3. In Circle.java, on line 6, the constant "pi" is not declared as static final or named in uppercase (Section 9)
+
+4. In Circle.java, on line 24, Triangle.java, on line 22: no spaces around operators, e.g. "2*pi*radius" (Section 8.2)
+
+5. In Point.java, on lines 23-33, Triangle.java, on lines 22-25: if/else statements without braces (Section 7.4)
